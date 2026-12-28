@@ -1,0 +1,6 @@
+{
+  "name": "NEON DRIVE – Futuristic Open World Car Simulator",
+  "description": "A landscape-only 3D futuristic open-world car driving simulator with Three.js PBR graphics, Rapier physics, 8 customizable vehicles, dynamic weather, AI traffic, and 7 game modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
